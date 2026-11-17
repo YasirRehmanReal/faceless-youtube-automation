@@ -1,6 +1,6 @@
 # faceless-youtube-automation
 
-My end-to-end system for producing faceless YouTube videos — from the first idea to a published, search-optimized video. This is the same workflow I use on my own faceless channel and for clients.
+My end-to-end system for producing faceless YouTube videos — from the first idea to a published, search-optimized video. This is the same workflow I use on my own faceless channel.
 
 ## 🔄 The Workflow: Idea → Upload
 
@@ -83,10 +83,3 @@ My end-to-end system for producing faceless YouTube videos — from the first id
 - Adobe Premiere Pro — editing
 - Adobe After Effects — motion graphics
 - Adobe Photoshop — thumbnails
-
-## 🔗 About Me
-
-I'm Yasir Rehman, a faceless YouTube video editor. I run my own faceless channel and help channel owners with editing, scripts, voice-over, thumbnails and YouTube SEO.
-
-- 🎥 YouTube: https://youtube.com/channel/UCI94_qJKOlz21dC181OyacQ
-- 💼 Upwork: https://www.upwork.com/freelancers/~01713612af81289153
